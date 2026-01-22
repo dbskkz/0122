@@ -1,0 +1,15 @@
+p{
+    color: forestgreen;
+}
+
+ table{
+    border: 1px solid red;
+    width: 100px;
+    height: 150px;
+    border-radius: 10px;
+    box-shadow: 10px 5px 10px;
+}
+*{
+    box-sizing: border-box;
+    /* 以箱子範圍為主，不超過 */
+}
